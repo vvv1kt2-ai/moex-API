@@ -31,5 +31,7 @@ data/*
 !data/watchlist.txt
 !data/ru-cal-snapshot.json
 
-# Личные заметки и журнал проекта
-.workbuddy-ai/
+# Личные заметки и журнал проекта. Навык агента (.workbuddy-ai/skills/) — наоборот,
+# версионируется: он часть инструментария и должен ехать вместе с репозиторием.
+.workbuddy-ai/*
+!.workbuddy-ai/skills/
