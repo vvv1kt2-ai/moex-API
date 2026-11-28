@@ -1,0 +1,7 @@
+# Список бумаг для периодического прогона tools/security-funds.mjs
+# По одному SECID в строке; строки с # игнорируются; можно вставлять CSV-строки (берётся первое поле).
+# Запуск: node tools/security-funds.mjs --secids-file data/watchlist.txt --scope bonds --diff data/fund-report-prev.json --csv data/fund-report.csv
+SU26238RMFS4
+RU000A10BFP3
+RU000A0JQ7Z2
+RU000A10DS74

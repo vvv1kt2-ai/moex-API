@@ -1,0 +1,35 @@
+# Перегенерируемые кэши ISS (создаются скриптами заново)
+data/*cache*.json
+data/iss-*-cache*.json
+data/covenants/*cache*.json
+
+# Дампы отладки и черновики
+probe-out/
+nb-dump/
+data/_*.txt
+
+# Логи
+*.log
+log_*.txt
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Рабочие данные: собираются скриптами из ISS, в репозитории не публикуются.
+# Исключение — ручные входные файлы (условия выпусков, группы эмитентов, рейтинги,
+# список наблюдения, офлайн-календарь): их нельзя восстановить запуском скрипта.
+data/*
+!data/terms/
+!data/terms/**
+!data/issuer-groups.json
+!data/fund-index-map.json
+!data/ratings-manual.json
+!data/watchlist.txt
+!data/ru-cal-snapshot.json
+
+# Личные заметки и журнал проекта
+.workbuddy-ai/

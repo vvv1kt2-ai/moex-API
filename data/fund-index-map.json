@@ -1,0 +1,1643 @@
+{
+ "note": "SECID фонда → базовый индекс; manual=true — курируемая запись",
+ "funds": {
+  "CASH": {
+   "indexid": "RUGBITR1Y",
+   "method": "corr-weak",
+   "corr": 0.278,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUMBTRNS",
+    "corr": 0.27
+   },
+   "fundName": "ААА БПИФ Ежедневный процент"
+  },
+  "AKAI": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.895,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.885
+   },
+   "fundName": "БПИФ Антиинфляционный"
+  },
+  "AKBC": {
+   "indexid": "EPSI",
+   "method": "corr",
+   "corr": 0.902,
+   "n": 84,
+   "constituents": 15,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUPAI",
+    "corr": 0.902
+   },
+   "fundName": "БПИФ Альфа Индекс голуб фишек"
+  },
+  "AKCN": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.828,
+   "n": 84,
+   "constituents": 18,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.777
+   },
+   "fundName": "БПИФ Альфа Индекс потреб сект"
+  },
+  "AKFB": {
+   "indexid": "BPSI",
+   "method": "corr-weak",
+   "corr": 0.657,
+   "n": 84,
+   "constituents": 95,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUPCI",
+    "corr": 0.584
+   },
+   "fundName": "БПИФ Альфа Обл с перем купоном"
+  },
+  "AKFN": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.781,
+   "n": 84,
+   "constituents": 13,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.753
+   },
+   "fundName": "БПИФ Альфа Индекс финансов"
+  },
+  "AKGD": {
+   "indexid": "RURPLRUBTR",
+   "method": "corr-weak",
+   "corr": 0.473,
+   "n": 84,
+   "constituents": 1,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLRUBCP",
+    "corr": 0.473
+   },
+   "fundName": "БПИФ Альфа Капитал Золото"
+  },
+  "AKGP": {
+   "indexid": "RURPLCP",
+   "method": "corr",
+   "corr": 0.843,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLTR",
+    "corr": 0.843
+   },
+   "fundName": "БПИФ АльфаКап Управ валют обл"
+  },
+  "AKHT": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.92,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.902
+   },
+   "fundName": "БПИФ Альфа Капитал ИТ Лидеры"
+  },
+  "AKIE": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.888,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.88
+   },
+   "fundName": "БПИФ Альфа Упр Акции с доходом"
+  },
+  "AKMB": {
+   "indexid": "RUGBICP5+",
+   "method": "corr",
+   "corr": 0.78,
+   "n": 84,
+   "constituents": 43,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUGBICP10Y",
+    "corr": 0.779
+   },
+   "fundName": "БПИФ Альфа Управляем облигации"
+  },
+  "AKMC": {
+   "indexid": "RUPCI",
+   "method": "corr-weak",
+   "corr": 0.315,
+   "n": 83,
+   "constituents": null,
+   "days": 83,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "BPSI",
+    "corr": 0.291
+   },
+   "fundName": "БПИФ Альфа Денежный рынок Юани"
+  },
+  "AKME": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.897,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.889
+   },
+   "fundName": "БПИФ Альфа Управляем Акции"
+  },
+  "AKMM": {
+   "indexid": "RUFLBITR",
+   "method": "corr-weak",
+   "corr": 0.529,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUFLGBITR",
+    "corr": 0.486
+   },
+   "fundName": "БПИФ Альфа Денежный рынок"
+  },
+  "AKMP": {
+   "indexid": "RUFLBITR",
+   "method": "corr-weak",
+   "corr": 0.515,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUFLGBITR",
+    "corr": 0.475
+   },
+   "fundName": "БПИФ Альфа Денежный рынок Плюс"
+  },
+  "AKPP": {
+   "indexid": "RURPLRUBTR",
+   "method": "corr-weak",
+   "corr": 0.4,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLRUBCP",
+    "corr": 0.4
+   },
+   "fundName": "БПИФ Альфа Платина-Палладий"
+  },
+  "AKQU": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.891,
+   "n": 84,
+   "constituents": 18,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.89
+   },
+   "fundName": "БПИФ Альфа Капитал Квант"
+  },
+  "AKUP": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.786,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.779
+   },
+   "fundName": "Альфа-Капитал Умный портфель"
+  },
+  "AMFL": {
+   "indexid": "RUCBITR1Y",
+   "method": "corr-weak",
+   "corr": 0.669,
+   "n": 84,
+   "constituents": 47,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBITRL3",
+    "corr": 0.623
+   },
+   "fundName": "БПИФ АТОН – Флоатеры"
+  },
+  "AMGB": {
+   "indexid": "RUGBITR10Y",
+   "method": "corr",
+   "corr": 0.995,
+   "n": 84,
+   "constituents": 7,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUGBITR5+",
+    "corr": 0.995
+   },
+   "fundName": "БПИФ АТОН - Длинные ОФЗ"
+  },
+  "AMGL": {
+   "indexid": "RURPLRUBCP",
+   "method": "corr-weak",
+   "corr": 0.469,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLRUBTR",
+    "corr": 0.469
+   },
+   "fundName": "АТОН - Накопительный в Золоте"
+  },
+  "AMIX": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.899,
+   "n": 66,
+   "constituents": null,
+   "days": 66,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.894
+   },
+   "fundName": "АТОН – Индекс МосБиржи"
+  },
+  "AMNR": {
+   "indexid": "RUFLBITR",
+   "method": "corr-weak",
+   "corr": 0.525,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUFLGBITR",
+    "corr": 0.482
+   },
+   "fundName": "АТОН – Накопительный в рублях"
+  },
+  "AMNY": {
+   "indexid": "RUMBITR1Y",
+   "method": "corr-weak",
+   "corr": 0.382,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "BPSI",
+    "corr": 0.341
+   },
+   "fundName": "АТОН - Накопительный в юанях"
+  },
+  "AMRE": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.909,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.906
+   },
+   "fundName": "БПИФ АТОН – Российские акции +"
+  },
+  "AMRH": {
+   "indexid": "RUCBTRNS",
+   "method": "corr",
+   "corr": 0.927,
+   "n": 84,
+   "constituents": 18,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBTR2A3A",
+    "corr": 0.926
+   },
+   "fundName": "БПИФ АТОН Рублевые облигации"
+  },
+  "AMVD": {
+   "indexid": "RUMBCPBBBNS",
+   "method": "corr-weak",
+   "corr": 0.475,
+   "n": 61,
+   "constituents": null,
+   "days": 61,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUMBTRBBBNS",
+    "corr": 0.454
+   },
+   "fundName": "АТОН – Облигации в долларах"
+  },
+  "AMVY": {
+   "indexid": "RUCEU",
+   "method": "corr",
+   "corr": 0.867,
+   "n": 61,
+   "constituents": null,
+   "days": 61,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUEU10",
+    "corr": 0.865
+   },
+   "fundName": "АТОН – Облигации в юанях"
+  },
+  "BCSB": {
+   "indexid": "RUEYBCSTR",
+   "method": "corr",
+   "corr": 0.983,
+   "n": 84,
+   "constituents": 45,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUEYBCSCP",
+    "corr": 0.971
+   },
+   "fundName": "БКС Облигации повыш доход"
+  },
+  "BCSD": {
+   "indexid": "RUFLBITR",
+   "method": "corr-weak",
+   "corr": 0.527,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUFLGBITR",
+    "corr": 0.486
+   },
+   "fundName": "БПИФ БКС Денежный рынок"
+  },
+  "BCSE": {
+   "indexid": "RURPLCP",
+   "method": "corr",
+   "corr": 0.856,
+   "n": 84,
+   "constituents": 3,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLTR",
+    "corr": 0.856
+   },
+   "fundName": "БПИФ БКС Валютные облигации"
+  },
+  "BCSG": {
+   "indexid": "RURPLRUBTR",
+   "method": "corr-weak",
+   "corr": 0.472,
+   "n": 84,
+   "constituents": 1,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLRUBCP",
+    "corr": 0.472
+   },
+   "fundName": "БПИФ БКС Золото"
+  },
+  "BCSR": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.901,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.894
+   },
+   "fundName": "БПИФ БКС Индекс Росс рынка"
+  },
+  "BCSW": {
+   "indexid": "EPSI",
+   "method": "corr",
+   "corr": 0.784,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUPAI",
+    "corr": 0.779
+   },
+   "fundName": "БПИФ БКС Всепогодный портфель"
+  },
+  "BNDA": {
+   "indexid": "RUCBTRA2A3Y",
+   "method": "corr",
+   "corr": 0.9,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBTRA2A",
+    "corr": 0.899
+   },
+   "fundName": "ДОХОДЪ Облигации 2025/28/31"
+  },
+  "BNDB": {
+   "indexid": "RUCBITR1Y",
+   "method": "corr",
+   "corr": 0.794,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBICP1Y",
+    "corr": 0.75
+   },
+   "fundName": "ДОХОДЪ Облигации 2026/29/32"
+  },
+  "BNDC": {
+   "indexid": "RUCBTRA2A",
+   "method": "corr",
+   "corr": 0.905,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBTRA2A3Y",
+    "corr": 0.905
+   },
+   "fundName": "ДОХОДЪ Облигации 2027/30/33"
+  },
+  "BOND": {
+   "indexid": "RUEYBCSTR",
+   "method": "corr",
+   "corr": 0.953,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUEYBCSCP",
+    "corr": 0.938
+   },
+   "fundName": "ДОХОДЪ Сбондс Корп. обл. РФ"
+  },
+  "CNYM": {
+   "indexid": "RUCBITRL1",
+   "method": "corr-weak",
+   "corr": 0.244,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBITR1Y",
+    "corr": 0.232
+   },
+   "fundName": "ВИМ - Ликвидность. Юань"
+  },
+  "CORP": {
+   "indexid": "RUCBTRNS",
+   "method": "corr",
+   "corr": 0.983,
+   "n": 48,
+   "constituents": 2,
+   "days": 48,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBTR3YNS",
+    "corr": 0.979
+   },
+   "fundName": "БПИФ ОЗОН-Рублевые облигации"
+  },
+  "DIVD": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.889,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.867
+   },
+   "fundName": "БПИФ ДОХОДЪ Инд дивид акций"
+  },
+  "EQMX": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.902,
+   "n": 84,
+   "constituents": 41,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.898
+   },
+   "fundName": "БПИФ ВИМ - Индекс МосБиржи"
+  },
+  "ESGE": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.87,
+   "n": 84,
+   "constituents": 24,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.856
+   },
+   "fundName": "БПИФ ВИМ -УстойчРазвРоссКомп"
+  },
+  "ESGR": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.961,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.955
+   },
+   "fundName": "БПИФ РСХБ-МосБиржа-РСПП Вектор"
+  },
+  "FINC": {
+   "indexid": "RUEYBCSCP",
+   "method": "corr-weak",
+   "corr": 0.238,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RGBI",
+    "corr": 0.22
+   },
+   "fundName": "ФИНСТАР Денежный рынок +"
+  },
+  "FLOW": {
+   "indexid": "RUFLBICP",
+   "method": "corr-weak",
+   "corr": -0.252,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUFLGBICP",
+    "corr": -0.247
+   },
+   "fundName": "БПИФ Первая Ежемесячный доход"
+  },
+  "FMBR": {
+   "indexid": "RUGBICP3Y",
+   "method": "corr-weak",
+   "corr": 0.258,
+   "n": 84,
+   "constituents": 30,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBICP1Y",
+    "corr": 0.253
+   },
+   "fundName": "БПИФ Финам Облигац. с выплатой"
+  },
+  "FMMM": {
+   "indexid": "RUMBICP1Y",
+   "method": "corr-weak",
+   "corr": -0.22,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUMBITR1Y",
+    "corr": -0.219
+   },
+   "fundName": "БПИФ Финам Денежный рынок"
+  },
+  "FMSA": {
+   "indexid": "RUPMI",
+   "method": "corr-weak",
+   "corr": 0.381,
+   "n": 67,
+   "constituents": null,
+   "days": 67,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBTRA2A3Y",
+    "corr": 0.377
+   },
+   "fundName": "БПИФ Финам Активное управление"
+  },
+  "GOLD": {
+   "indexid": "RURPLRUBTR",
+   "method": "corr-weak",
+   "corr": 0.474,
+   "n": 84,
+   "constituents": 1,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLRUBCP",
+    "corr": 0.474
+   },
+   "fundName": "БПИФ ВИМ - Золото"
+  },
+  "GOOD": {
+   "indexid": "RUCBTRBBBNS",
+   "method": "corr",
+   "corr": 0.848,
+   "n": 84,
+   "constituents": 22,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBTR2B3B",
+    "corr": 0.835
+   },
+   "fundName": "ДОХОДЪ Стратегии денеж. рынка"
+  },
+  "GROD": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.86,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.838
+   },
+   "fundName": "БПИФ ДОХОДЪ Инд акций роста"
+  },
+  "INFL": {
+   "indexid": "RUGBINFCP",
+   "method": "corr-weak",
+   "corr": 0.644,
+   "n": 84,
+   "constituents": 4,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUGBINFTR",
+    "corr": 0.643
+   },
+   "fundName": "БПИФ Ингосстрах Инфляционный"
+  },
+  "INGO": {
+   "indexid": "BPSI",
+   "method": "corr",
+   "corr": 0.831,
+   "n": 84,
+   "constituents": 79,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUPCI",
+    "corr": 0.83
+   },
+   "fundName": "БПИФ Ингосстрах Корп облигации"
+  },
+  "LQDT": {
+   "indexid": "RUCBICPL1",
+   "method": "corr-weak",
+   "corr": -0.277,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUFLBITR",
+    "corr": 0.212
+   },
+   "fundName": "БПИФ Ликвидность УК ВИМ"
+  },
+  "MKBD": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.907,
+   "n": 84,
+   "constituents": 15,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.894
+   },
+   "fundName": "БПИФ МКБ Российские Див. Акции"
+  },
+  "MONY": {
+   "indexid": "RUEYBCSCP",
+   "method": "corr-weak",
+   "corr": 0.278,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBCPA2A3Y",
+    "corr": 0.264
+   },
+   "fundName": "БПИФ АК БАРС Денежный рынок"
+  },
+  "NFKL": {
+   "indexid": "RUFLBITR",
+   "method": "corr-weak",
+   "corr": 0.672,
+   "n": 64,
+   "constituents": null,
+   "days": 64,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUFLGBITR",
+    "corr": 0.621
+   },
+   "fundName": "БПИФ НФК-Сбереж-Ликвид"
+  },
+  "OBLG": {
+   "indexid": "RUCBICPL2",
+   "method": "corr",
+   "corr": 0.888,
+   "n": 84,
+   "constituents": 97,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBITRL2",
+    "corr": 0.884
+   },
+   "fundName": "БПИФ ВИМКорпоративныеоблигации"
+  },
+  "OFZS": {
+   "indexid": "RGBITR",
+   "method": "corr",
+   "corr": 1,
+   "n": 57,
+   "constituents": 29,
+   "days": 57,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUABITR",
+    "corr": 0.998
+   },
+   "fundName": "БПИФ УК ОЗОН-ОФЗ"
+  },
+  "OLIQ": {
+   "indexid": "RUFLBITR",
+   "method": "corr-weak",
+   "corr": 0.64,
+   "n": 62,
+   "constituents": null,
+   "days": 62,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUFLGBITR",
+    "corr": 0.586
+   },
+   "fundName": "БПИФ Озон Денежный рынок"
+  },
+  "PRIE": {
+   "indexid": "RURPLTR",
+   "method": "corr-weak",
+   "corr": 0.648,
+   "n": 84,
+   "constituents": 15,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLCP",
+    "corr": 0.647
+   },
+   "fundName": "БПИФ РСХБ-Облигации ИЭсДжи"
+  },
+  "PSGM": {
+   "indexid": "RURPLRUBTR",
+   "method": "corr-weak",
+   "corr": 0.473,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLRUBCP",
+    "corr": 0.473
+   },
+   "fundName": "БПИФ ПСБ Золотой рынок"
+  },
+  "PSMM": {
+   "indexid": "RUEYBCSCP",
+   "method": "corr-weak",
+   "corr": 0.284,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBCPA2A3Y",
+    "corr": 0.272
+   },
+   "fundName": "БПИФ РФИ ПСБ–Денежный рынок"
+  },
+  "PSRB": {
+   "indexid": "RUCBITRL2",
+   "method": "corr-weak",
+   "corr": 0.609,
+   "n": 84,
+   "constituents": 8,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBTR2A3A3Y",
+    "corr": 0.608
+   },
+   "fundName": "ПСБ  Рублевые облигации"
+  },
+  "PSRE": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.919,
+   "n": 84,
+   "constituents": 33,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.919
+   },
+   "fundName": "БПИФ ПСБ - Российские акции"
+  },
+  "RSHU": {
+   "indexid": "RURPLTR",
+   "method": "corr-weak",
+   "corr": 0.657,
+   "n": 84,
+   "constituents": 24,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLCP",
+    "corr": 0.655
+   },
+   "fundName": "БПИФ РСХБ Корп обл смарт бета"
+  },
+  "RU000A108ZB2": {
+   "indexid": "RGBITR",
+   "method": "corr",
+   "corr": 0.967,
+   "n": 84,
+   "constituents": 8,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RGBI",
+    "corr": 0.967
+   },
+   "fundName": "ВИМ Инвестиции 2х ОФЗ"
+  },
+  "RU000A109R27": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.896,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.896
+   },
+   "fundName": "2х Акции"
+  },
+  "RU000A10BM31": {
+   "indexid": "RURPLCP",
+   "method": "corr-weak",
+   "corr": 0.706,
+   "n": 84,
+   "constituents": 5,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLTR",
+    "corr": 0.705
+   },
+   "fundName": "ВИМ Инвестиции Валютное плечо"
+  },
+  "RUFO": {
+   "indexid": "RURPLTR",
+   "method": "corr",
+   "corr": 0.836,
+   "n": 52,
+   "constituents": 44,
+   "days": 52,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLCP",
+    "corr": 0.836
+   },
+   "fundName": "БПИФ ОЗОН-Валютные облигации"
+  },
+  "SAFE": {
+   "indexid": "BPSI",
+   "method": "corr-weak",
+   "corr": 0.531,
+   "n": 84,
+   "constituents": 28,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUFLBITR",
+    "corr": 0.444
+   },
+   "fundName": "БПИФ Первая Консерватив"
+  },
+  "SBBC": {
+   "indexid": "EPSI",
+   "method": "corr",
+   "corr": 0.972,
+   "n": 84,
+   "constituents": 15,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUPAI",
+    "corr": 0.967
+   },
+   "fundName": "БПИФ Первая Голубые фишки"
+  },
+  "SBBY": {
+   "indexid": "RURPLRUBCP",
+   "method": "corr",
+   "corr": 0.839,
+   "n": 84,
+   "constituents": 10,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLRUBTR",
+    "corr": 0.835
+   },
+   "fundName": "БПИФ Фонд Инструменты в юанях"
+  },
+  "SBCB": {
+   "indexid": "RURPLTR",
+   "method": "corr-weak",
+   "corr": 0.644,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLCP",
+    "corr": 0.642
+   },
+   "fundName": "БПИФ Первая Фонд валютн. облиг"
+  },
+  "SBCN": {
+   "indexid": "RURPLRUBCP",
+   "method": "corr",
+   "corr": 0.899,
+   "n": 84,
+   "constituents": 3,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLRUBTR",
+    "corr": 0.897
+   },
+   "fundName": "БПИФ Первая Сберегат. в юанях"
+  },
+  "SBDS": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.99,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.987
+   },
+   "fundName": "БПИФ Первая Фонд Моя цель 2045"
+  },
+  "SBFR": {
+   "indexid": "RUFLBITR",
+   "method": "corr-weak",
+   "corr": 0.646,
+   "n": 84,
+   "constituents": 55,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUFLGBITR",
+    "corr": 0.604
+   },
+   "fundName": "БПИФ Первая Облигации флоатеры"
+  },
+  "SBGB": {
+   "indexid": "BPSIG",
+   "method": "corr",
+   "corr": 0.957,
+   "n": 84,
+   "constituents": 29,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUPCI",
+    "corr": 0.83
+   },
+   "fundName": "БПИФ Первая Гос. облигации"
+  },
+  "SBGD": {
+   "indexid": "RURPLRUBTR",
+   "method": "corr-weak",
+   "corr": 0.473,
+   "n": 84,
+   "constituents": 1,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLRUBCP",
+    "corr": 0.472
+   },
+   "fundName": "БПИФ Первая Доступное золото"
+  },
+  "SBHI": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.953,
+   "n": 84,
+   "constituents": 17,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.941
+   },
+   "fundName": "БПИФ Первая Халяльные инвест"
+  },
+  "SBLB": {
+   "indexid": "BPSIG",
+   "method": "corr",
+   "corr": 0.982,
+   "n": 84,
+   "constituents": 13,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUPCI",
+    "corr": 0.866
+   },
+   "fundName": "БПИФПервая Долгосроч.гособлиг."
+  },
+  "SBMM": {
+   "indexid": "RUFLBITR",
+   "method": "corr-weak",
+   "corr": 0.529,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUFLGBITR",
+    "corr": 0.486
+   },
+   "fundName": "БПИФ Первая Сберегательный"
+  },
+  "SBMX": {
+   "indexid": "EPSI",
+   "method": "corr",
+   "corr": 0.971,
+   "n": 84,
+   "constituents": 46,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUPAI",
+    "corr": 0.97
+   },
+   "fundName": "БПИФ Первая Топ Рос. акций"
+  },
+  "SBPS": {
+   "indexid": "EPSI",
+   "method": "corr",
+   "corr": 0.987,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUPAI",
+    "corr": 0.986
+   },
+   "fundName": "БПИФ Первая Фонд Моя цель 2035"
+  },
+  "SBRB": {
+   "indexid": "BPSI",
+   "method": "corr",
+   "corr": 0.904,
+   "n": 84,
+   "constituents": 25,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUPCI",
+    "corr": 0.841
+   },
+   "fundName": "БПИФ  Первая Корп облигации"
+  },
+  "SBRI": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.939,
+   "n": 84,
+   "constituents": 30,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.925
+   },
+   "fundName": "БПИФ Первая Ответствен инвест"
+  },
+  "SBRS": {
+   "indexid": "BPSIG",
+   "method": "corr",
+   "corr": 0.94,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUPMI",
+    "corr": 0.91
+   },
+   "fundName": "БПИФ Первая Осторожный смарт"
+  },
+  "SBSC": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.906,
+   "n": 84,
+   "constituents": 54,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.878
+   },
+   "fundName": "БПИФ Первая Акции ср.и мал.кап"
+  },
+  "SCFT": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.951,
+   "n": 84,
+   "constituents": 21,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.943
+   },
+   "fundName": "БПИФ Технологии будущего"
+  },
+  "SCLI": {
+   "indexid": "RUEYBCSCP",
+   "method": "corr-weak",
+   "corr": 0.272,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBCPA2A3Y",
+    "corr": 0.257
+   },
+   "fundName": "БПИФ Ликвидный"
+  },
+  "SILA": {
+   "indexid": "RUGBITR1Y",
+   "method": "corr-weak",
+   "corr": -0.243,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUEYBCSCP",
+    "corr": 0.242
+   },
+   "fundName": "БПИФ Сила Ликвидности"
+  },
+  "SIPO": {
+   "indexid": "RUPMI",
+   "method": "corr",
+   "corr": 0.874,
+   "n": 84,
+   "constituents": 17,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUPAI",
+    "corr": 0.847
+   },
+   "fundName": "БПИФ Первая - Фонд АйПиО"
+  },
+  "SMCF": {
+   "indexid": "RUCBCP2A3A5Y",
+   "method": "corr-weak",
+   "corr": 0.169,
+   "n": 84,
+   "constituents": 25,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBTR2A3A5Y",
+    "corr": 0.162
+   },
+   "fundName": "БПИФ СОЛИД Денежный поток"
+  },
+  "SPRN": {
+   "indexid": "EPSI",
+   "method": "corr-weak",
+   "corr": 0.676,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUPAI",
+    "corr": 0.667
+   },
+   "fundName": "БПИФ Первая Портфель Лежебоки"
+  },
+  "STME": {
+   "indexid": "EPSI",
+   "method": "corr-weak",
+   "corr": 0.623,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUPAI",
+    "corr": 0.609
+   },
+   "fundName": "БПИФ Первая Вечный портфель"
+  },
+  "SUGB": {
+   "indexid": "RUGBITR3Y",
+   "method": "corr",
+   "corr": 0.905,
+   "n": 84,
+   "constituents": 6,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUGBICP3Y",
+    "corr": 0.904
+   },
+   "fundName": "БПИФ МКБ – ОФЗ 1-3 г"
+  },
+  "TBEU": {
+   "indexid": "RURPLCP",
+   "method": "corr-weak",
+   "corr": -0.364,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLTR",
+    "corr": -0.362
+   },
+   "fundName": "БПИФ ТКАПИТАЛ ОБЛИГАЦИИ Е"
+  },
+  "TBRU": {
+   "indexid": "RUCBICPL2",
+   "method": "corr",
+   "corr": 0.878,
+   "n": 84,
+   "constituents": 68,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBCPNS",
+    "corr": 0.875
+   },
+   "fundName": "БПИФ Т-Капитал ОБЛИГАЦИИ"
+  },
+  "TDIV": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.891,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.875
+   },
+   "fundName": "Т-Капитал ДИВИДЕНДНЫЕ АКЦИИ"
+  },
+  "TEUR": {
+   "indexid": "RUGBITR1Y",
+   "method": "corr-weak",
+   "corr": 0.392,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUGBICP1Y",
+    "corr": 0.226
+   },
+   "fundName": "БПИФ ТКАПИТАЛ ВЕЧНЫЙ ПОРТФ Е"
+  },
+  "TGLD": {
+   "indexid": "RURPLRUBTR",
+   "method": "corr-weak",
+   "corr": 0.473,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLRUBCP",
+    "corr": 0.473
+   },
+   "fundName": "БПИФ Т-Капитал ЗОЛОТО"
+  },
+  "TITR": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.947,
+   "n": 84,
+   "constituents": 13,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.931
+   },
+   "fundName": "Т-Капитал Акции роста"
+  },
+  "TLCB": {
+   "indexid": "RURPLRUBCP",
+   "method": "corr",
+   "corr": 0.893,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLRUBTR",
+    "corr": 0.891
+   },
+   "fundName": "Т-КАПИТАЛ ВАЛЮТНЫЕ ОБЛИГАЦИИ"
+  },
+  "TMON": {
+   "indexid": "RUFLBITR",
+   "method": "corr-weak",
+   "corr": 0.517,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUFLGBITR",
+    "corr": 0.478
+   },
+   "fundName": "T-КАПИТАЛ ДЕНЕЖНЫЙ РЫНОК"
+  },
+  "TMOS": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.903,
+   "n": 84,
+   "constituents": 47,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.9
+   },
+   "fundName": "БПИФ Т-КАПИТАЛ ИНДЕКС МОСБИРЖИ"
+  },
+  "TOFZ": {
+   "indexid": "RUGBITR10Y",
+   "method": "corr",
+   "corr": 0.995,
+   "n": 84,
+   "constituents": 18,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUGBITR5+",
+    "corr": 0.995
+   },
+   "fundName": "БПИФ Т-Капитал ОФЗ"
+  },
+  "TOPS": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.903,
+   "n": 52,
+   "constituents": null,
+   "days": 52,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.878
+   },
+   "fundName": "БПИФ ОЗОН-Акции индекса ММВБ"
+  },
+  "TPAY": {
+   "indexid": "RUCBTRB2B",
+   "method": "corr-weak",
+   "corr": 0.311,
+   "n": 84,
+   "constituents": 81,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBCPB2B",
+    "corr": 0.301
+   },
+   "fundName": "Т-Капитал Пассивный Доход"
+  },
+  "TRND": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.896,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.884
+   },
+   "fundName": "БПИФ Т-Капитал Трендовые акции"
+  },
+  "TRUR": {
+   "indexid": "RUPAI",
+   "method": "corr-weak",
+   "corr": 0.733,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.726
+   },
+   "fundName": "БПИФ Т-Кап ВЕЧНЫЙ ПОРТФ РУБ"
+  },
+  "TSAV": {
+   "indexid": "RUFLBITR",
+   "method": "corr",
+   "corr": 0.826,
+   "n": 42,
+   "constituents": null,
+   "days": 42,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUFLGBITR",
+    "corr": 0.8
+   },
+   "fundName": "Т-Капитал Накопительный"
+  },
+  "TUSD": {
+   "indexid": "RUGBITR1Y",
+   "method": "corr-weak",
+   "corr": 0.385,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUGBICP1Y",
+    "corr": 0.22
+   },
+   "fundName": "БПИФ ТКАПИТАЛ ВЕЧНЫЙ ПОРТФ Д"
+  },
+  "VDOR": {
+   "indexid": "RUCBCPB2B3B",
+   "method": "corr-weak",
+   "corr": 0.663,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBTRB2B3B",
+    "corr": 0.646
+   },
+   "fundName": "БПИФ Ренкап Высокодоходные обл"
+  },
+  "WILD": {
+   "indexid": "RUPAI",
+   "method": "corr",
+   "corr": 0.875,
+   "n": 84,
+   "constituents": null,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "EPSI",
+    "corr": 0.848
+   },
+   "fundName": "ДОХОДЪ. Анализ акций"
+  },
+  "XSECUR": {
+   "indexid": "RUCBCPB2B3B",
+   "method": "corr-weak",
+   "corr": -0.409,
+   "n": 32,
+   "constituents": 6,
+   "days": 32,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RUCBCPB2B",
+    "corr": -0.396
+   },
+   "fundName": "Т-Капитал Обеспеченные Активы"
+  },
+  "YUAN": {
+   "indexid": "RUEUESG",
+   "method": "corr-weak",
+   "corr": 0.697,
+   "n": 84,
+   "constituents": 17,
+   "days": 84,
+   "checkedAt": "2026-09-22",
+   "runnerUp": {
+    "indexid": "RURPLTR",
+    "corr": 0.69
+   },
+   "fundName": "БПИФ Облигации в юанях"
+  }
+ }
+}
